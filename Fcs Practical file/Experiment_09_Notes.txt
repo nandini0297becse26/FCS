@@ -1,0 +1,45 @@
+==============================================================================
+ FoCS PRACTICAL - EXPERIMENT 9
+ Nandini Aggarwal | Roll No: 2610990297 | Chitkara University
+==============================================================================
+
+TITLE: Creating and managing a GitHub repository; synchronizing local and
+       remote repositories
+
+OBJECTIVE
+  To link a local repository to a remote host, publish code, clone an existing
+  repository and synchronize changes between environments.
+
+THEORY
+  GitHub hosts remote Git repositories.
+    git remote add origin <url> : links local repo to the remote
+    git push -u origin main     : uploads commits and sets upstream tracking
+    git clone <url> <dir>       : copies a remote repo locally
+    git pull origin main        : fetches and merges remote changes
+
+STEPS
+  1. Create the repository on GitHub (github-sync-demo).
+  2. git init, add README.md and index.js, commit.
+  3. git branch -M main
+  4. git remote add origin https://github.com/nandini26cse/github-sync-demo.git
+  5. git push -u origin main
+  6. Clone into a second folder (cloned_project), edit README.md, commit, push.
+  7. In the first folder: git pull origin main.
+
+OUTPUT
+  $ git remote -v
+  origin https://github.com/nandini26cse/github-sync-demo.git (fetch)
+  origin https://github.com/nandini26cse/github-sync-demo.git (push)
+  $ git push -u origin main
+  * [new branch]  main -> main
+  Branch 'main' set up to track remote branch 'main' from 'origin'.
+  $ git pull origin main
+  Updating 4b9c210..8d2f491
+  Fast-forward
+   README.md | 1 +
+  $ cat README.md
+  # GitHub Synchronization Lab
+  New line added from secondary environment.
+
+RESULT: The local repository was published to GitHub and synchronized with a
+cloned copy through push and pull.

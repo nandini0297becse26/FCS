@@ -1,0 +1,43 @@
+==============================================================================
+ FoCS PRACTICAL - EXPERIMENT 12
+ Nandini Aggarwal | Roll No: 2610990297 | Chitkara University
+==============================================================================
+
+TITLE: Virtualization - creating and using a virtual machine
+
+OBJECTIVE
+  To demonstrate virtualization by provisioning an Ubuntu-Lab VM in Oracle VM
+  VirtualBox and running core Linux commands in the guest OS.
+
+THEORY
+  Virtualization lets one physical machine run several isolated virtual
+  machines. A hypervisor (VirtualBox is a Type 2 hypervisor) shares the host's
+  CPU, memory and disk among guests, each with its own operating system.
+
+OBSERVATION TABLE
+  No.  Activity                   Observation
+  ---  -------------------------  -------------------------------------
+   1   Virtualization software    Oracle VirtualBox
+   2   Virtual machine name       Ubuntu-Lab
+   3   Guest operating system     Ubuntu Linux
+   4   RAM allocated              2048 MB (2 GB)
+   5   Virtual disk               20 GB (VDI, dynamically allocated)
+   6   Directory and file created lab/test.txt ("Virtualization Lab")
+
+OUTPUT
+  nandini@Ubuntu-Lab:~$ lsb_release -a
+  Distributor ID: Ubuntu
+  Description:    Ubuntu 22.04.5 LTS
+  Release:        22.04
+  Codename:       jammy
+  nandini@Ubuntu-Lab:~$ nproc && free -h | head -n 2
+  2
+                total   used   free  shared  buff/cache  available
+  Mem:          1.9Gi  642Mi  798Mi    22Mi      512Mi      1.1Gi
+  nandini@Ubuntu-Lab:~/lab$ echo "Virtualization Lab" > test.txt && cat test.txt
+  Virtualization Lab
+  nandini@Ubuntu-Lab:~/lab$ uname -a
+  Linux Ubuntu-Lab 6.8.0-48-generic #48~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC 2026 x86_64 GNU/Linux
+
+RESULT: A virtual machine was created in VirtualBox and used to run Linux
+commands, demonstrating virtualization.

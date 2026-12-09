@@ -1,0 +1,41 @@
+==============================================================================
+ FoCS PRACTICAL - EXPERIMENT 8
+ Nandini Aggarwal | Roll No: 2610990297 | Chitkara University
+==============================================================================
+
+TITLE: Linux command-line operations - file management, navigation, viewing,
+       and help
+
+OBJECTIVE
+  To build foundational CLI skills: navigate the filesystem, manage files and
+  directories, inspect text and use built-in documentation.
+
+COMMAND TABLE
+  Category    Commands                 Function                  Options
+  ----------  -----------------------  ------------------------  --------------
+  Navigation  pwd, ls, cd              print path, list, change  -l -a -h ~ .. -
+  Management  mkdir, touch, cp, mv, rm create, copy, move,       -p -v -r -i -f
+                                       rename, delete
+  Viewing     cat, less, head, tail    whole, paged, top, bottom -n -N
+  Help        man, whatis, --help      manuals and flag summary  man 1 ls, -k
+
+OUTPUT
+  $ mkdir -p ~/cli_lab/notes ~/cli_lab/data && cd ~/cli_lab
+  $ touch notes/day1.txt notes/day2.txt data/dataset1.csv
+  $ cp notes/day1.txt notes/day1_backup.txt && mv notes/day1_backup.txt data/
+  $ mv notes/day2.txt notes/day2_archived.txt
+  $ ls -l notes data
+  data:
+  -rw-rw-r-- 1 nandini nandini  0 Nov 30 14:57 dataset1.csv
+  -rw-rw-r-- 1 nandini nandini 37 Nov 30 14:57 day1_backup.txt
+  notes:
+  -rw-rw-r-- 1 nandini nandini 37 Nov 30 14:57 day1.txt
+  -rw-rw-r-- 1 nandini nandini 37 Nov 30 14:57 day2_archived.txt
+  $ tail -n 2 /etc/passwd
+  systemd-coredump:x:999:999:systemd Core Dumper:/:/usr/sbin/nologin
+  nandini:x:1000:1000:Nandini:/home/nandini:/bin/bash
+  $ rm -i ~/cli_lab/data/day1_backup.txt ~/cli_lab/data/dataset1.csv   (y, y)
+  $ rmdir ~/cli_lab/data
+
+RESULT: Files and directories were created, copied, moved, viewed and removed
+using CLI commands.

@@ -1,0 +1,52 @@
+==============================================================================
+ FoCS PRACTICAL - EXPERIMENT 10
+ Nandini Aggarwal | Roll No: 2610990297 | Chitkara University
+==============================================================================
+
+TITLE: Cloud computing concepts - service models (IaaS, PaaS, SaaS) and
+       deployment models
+
+OBJECTIVE
+  To study the service and deployment models of cloud computing and
+  demonstrate them with hands-on activities on Google Cloud.
+
+SERVICE MODELS
+  IaaS - Infrastructure as a Service. Rent virtual computing infrastructure.
+         Examples: Google Compute Engine, Amazon EC2.
+  PaaS - Platform as a Service. Build and deploy apps without managing servers.
+         Examples: Google App Engine, Azure App Service.
+  SaaS - Software as a Service. Use ready-made software online.
+         Examples: Gmail, Google Docs, Microsoft 365.
+
+DEPLOYMENT MODELS
+  Public    : third-party provider, shared multi-tenant access.
+              Use case: Google Cloud VM, student web hosting.
+  Private   : one organization, dedicated infrastructure.
+              Use case: bank core systems, internal ERP.
+  Hybrid    : private and public clouds connected.
+              Use case: bursting traffic from local servers to GCP.
+  Community : shared among organizations with common needs.
+              Use case: university research consortium, healthcare.
+
+HANDS-ON (Google Cloud project: nandini-focs-lab)
+  Part A - IaaS (Compute Engine):
+           Name cloud-lab | Zone us-central1-a | Machine e2-small |
+           OS Ubuntu 22.04 LTS | IP 10.128.0.2 (internal) / 34.132.88.14 (external)
+  Part B - PaaS (App Engine):
+           Service default | Version v1 | Serving 100% | Runtime python311 |
+           URL https://nandini-focs-lab.uc.r.appspot.com
+  Part C - SaaS (Google Docs):
+           Document FoCS_Cloud_Lab_Notes created and shared in the browser
+           with no local installation.
+
+SSH OUTPUT
+  nandini@cloud-lab:~$ pwd
+  /home/nandini
+  nandini@cloud-lab:~$ mkdir cloudlab && cd cloudlab
+  nandini@cloud-lab:~/cloudlab$ echo "Hello Cloud" > test.txt && cat test.txt
+  Hello Cloud
+  nandini@cloud-lab:~/cloudlab$ uname -a
+  Linux cloud-lab 6.8.0-1014-gcp #16~22.04.1-Ubuntu SMP 2026 x86_64 GNU/Linux
+
+RESULT: IaaS, PaaS and SaaS were demonstrated on Google Cloud, and the four
+deployment models were studied.
